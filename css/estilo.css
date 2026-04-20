@@ -1,0 +1,22 @@
+body{
+    background-color: blueviolet;
+}
+.titulo{
+    background-color: brown;
+    margin: 5px;
+    padding: 5px;
+}
+.foto{
+    background-color: cadetblue;
+    width: 350px;
+    height: 300px;
+    padding: 5px;
+}
+.contenido{
+    background-color: rgb(207, 35, 35);
+    display: flex;
+}
+.titulo,.pie{
+    background-color: rgb(107, 107, 172);
+    text-align: center;
+}
